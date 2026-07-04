@@ -2,3 +2,51 @@ body{
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
 }
+
+header {
+  background-color: rgb(221, 233, 233);
+}
+
+nav a {
+  text-decoration: none;
+
+}
+
+nav {
+  display: inline-block;
+  width: 80%;
+  height: fit-content;
+}
+
+header img {
+  display: grid;
+}
+
+ul {
+  display: grid;
+  justify-content: space-around;
+  grid-auto-flow: column;
+  list-style-type: none;
+}
+
+li {
+  display: list-item;
+  text-align: -webkit-match-parent;
+}
+
+p {
+  text-indent: 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    align-content: center;
+    justify-content:  space-evenly;
+    align-items: start;
+    justify-items: stretch;
+}
+
+main img {
+  width: 40%;
+}
